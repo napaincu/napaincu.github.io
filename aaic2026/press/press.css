@@ -1,8 +1,9 @@
 /* Newsroom pages (press/). Laid out like the TAAI 2026 press centre, using the
-   competition site's own palette from ../style.css. */
+   competition site's own palette from ../style.css. Content is a centred 1240px
+   column; the side padding never drops below the site's usual 5vw. */
 .press-page { background: var(--paper); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-.press-hero { background: #0d2119; color: white; padding: 128px 5vw 54px; }
+.press-hero { background: #0d2119; color: white; padding: 128px max(5vw, calc((100% - 1240px) / 2)) 54px; }
 .press-crumbs { display: flex; flex-wrap: wrap; gap: 8px; font: 13.5px monospace; letter-spacing: .06em; color: rgba(255,255,255,.7); margin-bottom: 26px; }
 .press-crumbs a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .press-crumbs a:hover { color: var(--lime); }
@@ -17,7 +18,7 @@
 
 .press-card { border: 1px solid var(--line); background: var(--surface-alt); padding: 22px 24px; }
 .press-card h3 { margin: 0 0 14px; font-size: 18px; }
-.press-index { padding: 30px 5vw 90px; max-width: 1180px; }
+.press-index { padding: 30px max(5vw, calc((100% - 1240px) / 2)) 90px; }
 .press-sec { padding-top: 54px; scroll-margin-top: 80px; }
 .press-sec > h2 { font-size: clamp(26px, 2.6vw, 36px); margin: 0 0 20px; }
 .press-count { font-size: .6em; color: var(--muted); font-weight: 600; }
@@ -62,7 +63,7 @@
 .press-contact p { margin: 0; font-size: 15.5px; line-height: 1.7; }
 
 /* release page */
-.press-release { padding: 40px 5vw 90px; }
+.press-release { padding: 40px max(5vw, calc((100% - 1240px) / 2)) 90px; }
 .press-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; grid-template-areas: "body top" "body bottom"; grid-template-rows: auto 1fr; gap: 0 44px; max-width: 1240px; }
 .press-aside-top { grid-area: top; }
 .press-aside-bottom { grid-area: bottom; align-self: start; position: sticky; top: 90px; }
